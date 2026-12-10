@@ -2,6 +2,10 @@
 
 Classifies short video clips into human actions using CNN backbones with temporal models. The main idea is **frame selection**: instead of sampling frames at fixed intervals, pick the frames where the scene actually changes (histogram difference), so a short sequence carries more of the action.
 
+**Walk-through:** a short captioned tour of this case study ([full video](assets/walkthrough.mp4)).
+
+![Walk-through](assets/walkthrough.gif)
+
 ## Results (10-class UCF101 subset)
 
 | Model | Frame selection | Best val. accuracy |
